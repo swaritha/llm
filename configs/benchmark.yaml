@@ -1,0 +1,19 @@
+models:
+  - name: distilgpt2
+    type: causal_lm
+
+  - name: gpt2
+    type: causal_lm
+
+  
+
+dataset:
+  path: data/prompts.jsonl
+  max_prompts: 20
+
+generation:
+  max_new_tokens: 50
+  temperature: 0.7
+
+output_dir: outputs/
+device: auto
